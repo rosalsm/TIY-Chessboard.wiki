@@ -3,7 +3,7 @@
 
 How is that example a Model of a chessboard?
 
-Because it has 2 dimensions, so we have 2 arrays. First for vertical position in the board and second for horizontal position in the board.
+Because it has 2 dimensions, so we have 8 arrays with 8 values each for a total of 64 values in the board. Each piece has 2 values, 2 dimensions,first for vertical position in the board and second for horizontal position in the board.
 
 What are the representations of the pieces?
 
@@ -11,7 +11,10 @@ The first letter of the name of each piece. R for rook (torre), N for Knight(cab
 Those are the values of the arrays.
 
 What attributes of the pieces are represented?
+The name of the pieces K, Q, N, etc.
+
 What attributes of the board are represented?
+They should be the arrays in the board.
 
 How are moves recorded on the board?
 What should happen when a piece is captured?
